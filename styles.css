@@ -1,0 +1,14 @@
+*{box-sizing:border-box}body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,'Helvetica Neue',Arial,sans-serif;margin:0;line-height:1.6;color:#17202A}
+header{padding:2rem 1rem;text-align:center;background:#F2F4F8;border-bottom:1px solid #E5E7EB}
+.logo{width:120px;height:120px;object-fit:contain;display:block;margin:0 auto 0.5rem auto;border-radius:8px;background:#fff;border:1px solid #e0e0e0}
+h1{margin:0.2rem 0 0.3rem 0;font-size:1.8rem}
+.tagline{margin:0;color:#445;opacity:.9}
+nav{display:flex;justify-content:center;gap:1rem;padding:0.75rem;border-bottom:1px solid #eee;position:sticky;top:0;background:#fff}
+nav a{text-decoration:none;color:#0A66C2;font-weight:600}
+main{max-width:960px;margin:0 auto;padding:1.5rem}
+h2{margin-top:1.5rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;padding:0}
+.grid li{list-style:none;border:1px solid #E5E7EB;padding:1rem;border-radius:10px;background:#fff}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.card{border:1px solid #E5E7EB;padding:1rem;border-radius:10px;background:#fff}
+footer{border-top:1px solid #eee;padding:1.25rem;text-align:center;background:#F8F9FA}

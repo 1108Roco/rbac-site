@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RBAC Builders Inc.</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <img src="assets/logo-placeholder.png" alt="RBAC Builders Inc. Logo" class="logo">
+    <h1>RBAC Builders Inc.</h1>
+    <p class="tagline">Licensed General Contractor · CSLB 1136528</p>
+  </header>
+
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="intro">
+      <h2>Quality Construction in the Bay Area</h2>
+      <p>We build additions, ADUs, remodels, structural framing, electrical & plumbing rough-in, drywall, paint, and more. Bilingual service (English/Spanish). Serving San Leandro, San José, Fremont, Pleasanton, and nearby cities.</p>
+    </section>
+
+    <section id="services">
+      <h2>Services</h2>
+      <ul class="grid">
+        <li><strong>Additions & ADUs</strong><br>Complete builds, foundations, framing, MEP rough.</li>
+        <li><strong>Kitchen & Bath Remodels</strong><br>Demolition, cabinets, tile, counters, lighting.</li>
+        <li><strong>Structural Framing</strong><br>PSL/steel beams, headers, shear walls, stairs.</li>
+        <li><strong>Exterior</strong><br>Roof replacement, decks, siding, exterior paint.</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Recent Work</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>500 sq ft Addition · San José, CA</h3>
+          <p>Two bedrooms + one bath addition including rough MEP and exterior finishes.</p>
+        </article>
+        <article class="card">
+          <h3>Structural Wall Removal · Newark, CA</h3>
+          <p>Flush PSL beam installation with engineering and permits.</p>
+        </article>
+        <article class="card">
+          <h3>Kitchen Remodel · Santa Clara, CA</h3>
+          <p>Cabinets, LED lighting, custom countertop & backsplash, under-cabinet lights.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p><strong>RBAC Builders Inc.</strong><br>
+         License CSLB 1136528<br>
+         Phone: <a href="tel:+15103316921">(510) 331-6921</a><br>
+         Email: <a href="mailto:rbacbuilders@gmail.com">rbacbuilders@gmail.com</a><br>
+         Address: 1341 Devonshire Ave, San Leandro, CA
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> RBAC Builders Inc. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
